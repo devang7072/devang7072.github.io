@@ -160,52 +160,59 @@
       <img src="icon.png" alt="BunnyNest App Icon">
       <div>
         <h1>Privacy Policy for BunnyNest</h1>
-        <div class="meta-date">Application ID: <code>com.bunnynest.game</code> &bull; Effective Date: November 18, 2026 &bull; Last Updated: November 18, 2026</div>
-        <span class="badge-pill">Family Safe &bull; Local-First Gameplay &bull; Zero Personal Tracking</span>
+        <div class="meta-date">Application ID: <code>com.bunnynest.game</code> &bull; Effective Date: November 18, 2026 &bull; Last Updated: December 19, 2026</div>
+        <span class="badge-pill">Mixed Audience &bull; Neutral Age Screen &bull; Local-First Gameplay</span>
       </div>
     </div>
 
     <div class="highlight-box">
-      <p><strong>Executive Summary:</strong> BunnyNest is a calming, offline-friendly spatial logic puzzle game engineered by <strong>Devang Bhumbhaliya Babubhai</strong>. <strong>All gameplay progress (500 levels, unlocked rabbit companions, high scores, customization themes, audio settings) is stored strictly on your local device.</strong> We do not operate remote databases, do not require user accounts or profiles, and do not harvest, track, or sell personal data. Advertising provided via Google AdMob is strictly configured in G-rated Family-Safe mode in full compliance with the Google Play Families Policy and COPPA.</p>
+      <p><strong>Executive Summary:</strong> BunnyNest is a calming, offline-friendly Shikaku spatial logic puzzle game for all ages and families, developed by <strong>Devang Bhumbhaliya Babubhai</strong>. <strong>We do not operate remote servers or require user accounts.</strong> All gameplay progress (500 levels, unlocked companions, scores, themes, settings, and your locally entered birth year from our neutral age screen) is stored strictly on your device. Advertising is served via <strong>Google AdMob</strong> with a maximum rating of <strong>General (G)</strong>; AdMob does not initialize until the neutral age screen is completed, and players who may be under 13 (or under 16 in the EEA) receive child-directed / non-personalized ads in compliance with COPPA, GDPR-K, and the Google Play Families Policy.</p>
     </div>
 
     <h2>1. Introduction &amp; Scope</h2>
     <p>This Privacy Policy applies to the mobile game <strong>BunnyNest — Cozy Spatial Logic Puzzle</strong> (referred to as "the Game", "the Application", "we", "us", or "our"), engineered and maintained by <strong>Devang Bhumbhaliya Babubhai</strong> ("Developer"), distributed via the Google Play Store under package identifier <code>com.bunnynest.game</code>.</p>
     <p>We are deeply committed to respecting your digital privacy. This policy informs players, parents, and legal guardians of our practices regarding the collection, use, and disclosure of information when playing BunnyNest.</p>
 
-    <h2>2. Local-First Architecture &amp; Data We Do NOT Collect</h2>
-    <p>BunnyNest is built from the ground up around a sovereign, local-first paradigm:</p>
+    <h2>2. Local-First Architecture &amp; Information Stored On Your Device</h2>
+    <p>BunnyNest is built around a local-first architecture with no developer-operated backend servers:</p>
     <ul>
-      <li><strong>No Account Registration:</strong> You do not need an email, phone number, or social media login to play the full campaign and all 500 levels.</li>
-      <li><strong>No Personal Identification:</strong> We never collect names, phone numbers, contact books, biometric identifiers, GPS locations, or hardware serial numbers.</li>
-      <li><strong>On-Device Progress Storage:</strong> All puzzle state (completed levels, unlocked rabbit companions, golden carrots, lucky spin status, audio toggles, and color theme preferences) is saved exclusively on your local device via sandboxed on-device application storage (<code>localStorage</code> / <code>IndexedDB</code>).</li>
-      <li><strong>Offline By Default:</strong> The entire game engine, logic generator, and rabbit collections run natively on your device without requiring an active internet connection.</li>
+      <li><strong>No Account Registration:</strong> You do not need an email address, phone number, or social media login to play the game.</li>
+      <li><strong>No Direct Collection of Personal Information by Us:</strong> The Developer does not collect, store, or sell names, emails, phone numbers, contact lists, biometric identifiers, precise GPS location, or hardware serial numbers.</li>
+      <li><strong>On-Device Progress &amp; Age Screen Storage:</strong> All puzzle progress (completed levels, unlocked companions, in-game carrots, daily missions, audio toggles, and theme preferences) — as well as the <strong>birth year</strong> you enter on the neutral age screen — is stored strictly on your local device via sandboxed application storage (<code>localStorage</code> / <code>IndexedDB</code>). Your birth year is used only on-device to select age-appropriate ad settings and is never transmitted to our servers.</li>
+      <li><strong>Offline Friendly:</strong> Core puzzle gameplay runs locally on your device without requiring an active internet connection.</li>
     </ul>
 
     <h2>3. Advertising &amp; Third-Party Services (Google AdMob)</h2>
-    <p>BunnyNest is free to download and supported by transparent, family-safe mobile advertising provided by <strong>Google AdMob</strong> (Google LLC). To ensure full protection for players of all ages, our advertising integration strictly enforces the following standards:</p>
+    <p>BunnyNest is free to download and supported by advertising provided by <strong>Google AdMob</strong> (Google LLC), a Google Play Families Self-Certified ad SDK. To protect younger players while serving a mixed audience of all ages, AdMob does <strong>not</strong> initialize until the neutral age screen is completed, and our integration applies conservative, birth-year-based safeguards:</p>
     <ul>
-      <li><strong>Family-Safe &amp; Child-Directed Configuration:</strong> The game initializes AdMob with <code>tagForChildDirectedTreatment = true</code>, <code>tagForUnderAgeOfConsent = true</code>, and <code>maxAdContentRating = General (G)</code>.</li>
-      <li><strong>Non-Personalized Ads:</strong> In accordance with Google Play's Families Policy and COPPA regulations, behavioral profiling, tracking cookies, and interest-based ad targeting are completely disabled. Any ads served are purely contextual and strictly suitable for all audiences.</li>
-      <li><strong>Voluntary Rewarded Ads:</strong> Players may choose to watch short video advertisements voluntarily to earn bonus in-game rewards (such as extra hints or golden carrots). These rewards are completely optional and never forced.</li>
-      <li><strong>Frequency Caps:</strong> Non-intrusive interstitial ads are strictly rate-limited and never interrupt active puzzle gameplay or spatial calculations.</li>
-      <li><strong>Google's Privacy Policy:</strong> For more details regarding Google's ad serving and data processing practices, please consult the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob Policies</a>.</li>
+      <li><strong>Players Who May Be Under 13 (<code>currentYear - birthYear &le; 13</code>):</strong> Initialized with <code>tagForChildDirectedTreatment = true</code>, <code>tagForUnderAgeOfConsent = true</code>, <code>maxAdContentRating = General (G)</code>, and non-personalized ads only (<code>npa = true</code>).</li>
+      <li><strong>Players Who May Be Ages 13&ndash;15 (<code>currentYear - birthYear &le; 16</code>):</strong> Initialized with <code>tagForChildDirectedTreatment = false</code>, <code>tagForUnderAgeOfConsent = true</code>, <code>maxAdContentRating = General (G)</code>, and non-personalized ads only (<code>npa = true</code>).</li>
+      <li><strong>General Audience Players (Older Than 16):</strong> Initialized with <code>tagForChildDirectedTreatment = false</code>, <code>tagForUnderAgeOfConsent = false</code>, and <code>maxAdContentRating = General (G)</code>, subject to device settings and applicable privacy laws.</li>
+      <li><strong>Data Processed Automatically by Google AdMob:</strong> When connected to the internet and serving ads, the Google Mobile Ads SDK may automatically collect and share technical information such as device/app identifiers (including the Android Advertising ID for eligible general-audience users), IP address (which may indicate approximate location), ad interaction events, and crash/diagnostic data for ad delivery, analytics, and fraud prevention.</li>
+      <li><strong>Voluntary Rewarded Ads &amp; Pacing:</strong> Players may voluntarily watch rewarded video ads for bonus in-game items (such as extra hints or carrots). Interstitial ads are rate-limited and never interrupt an active drag or puzzle interaction.</li>
+      <li><strong>Google's Privacy Policy:</strong> For full details on Google's data processing and ad serving practices, please review the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>, <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener">Google Mobile Ads SDK Data Disclosures</a>, and <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob Policies</a>.</li>
     </ul>
 
     <h2>4. Android Device Permissions</h2>
-    <p>BunnyNest requests only the minimum essential operating system permissions:</p>
+    <p>BunnyNest uses only the minimum permissions needed for gameplay and advertising:</p>
     <ul>
-      <li><code>android.permission.INTERNET</code>: Allows the game to fetch family-safe advertisements and voluntary rewarded video ads when connected to the internet.</li>
-      <li><code>android.permission.ACCESS_NETWORK_STATE</code>: Allows the game to detect offline mode and gracefully disable ad requests when no network connection is available.</li>
+      <li><code>android.permission.INTERNET</code>: Allows the game to fetch Google AdMob advertisements and voluntary rewarded video ads when online.</li>
+      <li><code>android.permission.ACCESS_NETWORK_STATE</code>: Merged by the Google Mobile Ads SDK to check network connectivity and gracefully handle offline mode.</li>
+      <li><code>com.google.android.gms.permission.AD_ID</code>: Used by the Google Mobile Ads SDK for general-audience ad serving and fraud prevention. Under Google Play Families Policy and COPPA, the Advertising ID is not used for personalized/interest-based advertising for users identified as under 13 (or under 16 in the EEA).</li>
     </ul>
-    <p>BunnyNest does <strong>not</strong> request access to your camera, microphone, contacts, location, storage files, or phone state.</p>
+    <p>BunnyNest does <strong>not</strong> request access to your camera, microphone, contacts, precise location, storage files, or phone state.</p>
 
-    <h2>5. Children's Privacy (COPPA &amp; GDPR-K Compliance)</h2>
-    <p>BunnyNest is designed for general audiences and families. Because our game does not collect, transmit, or store any personal data, and because all third-party advertising is locked in strict G-rated non-personalized mode, we fully comply with the Children's Online Privacy Protection Act (COPPA), the General Data Protection Regulation (GDPR / GDPR-K), and the Google Play Families Policy.</p>
-    <p>We do not knowingly collect personal information from children under the age of 13 (or under 16 in the European Economic Area). If a parent or guardian discovers that any personal data has been transmitted inadvertently, please contact us immediately, and we will take prompt corrective action.</p>
+    <h2>5. Children's Privacy (COPPA, GDPR-K &amp; Google Play Families Policy)</h2>
+    <p>BunnyNest is designed for a <strong>mixed audience — everyone, including children under 13 and families</strong>. We take children's privacy seriously:</p>
+    <ul>
+      <li><strong>Neutral Age Screen:</strong> On first launch, players are asked to enter their birth year through a neutral selector with no pre-filled age and no incentive to enter an older year.</li>
+      <li><strong>Conservative Classification:</strong> Because only birth year is requested, any player whose maximum possible age this calendar year is 13 or younger (meaning they could still be 12) is automatically treated as a child, and 16 or younger is treated as under the EEA age of consent.</li>
+      <li><strong>No Personal Data Collected by Us:</strong> We do not knowingly collect, store, or transmit personal information from children under 13 (or under 16 in the EEA) to our own servers. The birth year stays strictly on the device, and AdMob requests for younger users are strictly flagged for child-directed / under-age-of-consent treatment, non-personalized serving, and a <strong>G</strong> content rating.</li>
+      <li><strong>Parental Questions &amp; Removal:</strong> If a parent or guardian believes personal information has been shared inadvertently or has questions about children's privacy in BunnyNest, please contact us using the details below and we will respond promptly.</li>
+    </ul>
 
     <h2>6. Data Security &amp; Data Deletion</h2>
-    <p>Because all gameplay data resides entirely on your device, you have complete control over your data at all times. You can permanently erase all progress, saved themes, and scores at any time by clearing the application storage via Android Settings (<strong>Settings &gt; Apps &gt; BunnyNest &gt; Storage &gt; Clear Data</strong>) or by uninstalling the application.</p>
+    <p>Because all gameplay data and your neutral age screen response reside entirely on your device, you have complete control over your local data at all times. You can permanently erase all progress, saved themes, scores, and local age settings by clearing application storage via Android Settings (<strong>Settings &gt; Apps &gt; BunnyNest &gt; Storage &gt; Clear Data</strong>) or by uninstalling the application. To manage Google's ad personalization settings on your device, visit <strong>Android Settings &gt; Google &gt; Ads</strong>.</p>
 
     <h2>7. Changes to This Privacy Policy</h2>
     <p>We may update this Privacy Policy from time to time to reflect product enhancements, legal updates, or changes in regulatory standards. Any revisions will be published immediately on this page with an updated "Last Updated" date. We encourage players to review this page periodically.</p>
