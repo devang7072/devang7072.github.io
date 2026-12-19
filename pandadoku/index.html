@@ -160,13 +160,13 @@
       <img src="icon.png" alt="PandaDoku App Icon">
       <div>
         <h1>Privacy Policy for PandaDoku</h1>
-        <div class="meta-date">Application ID: <code>com.devang.pandadoku</code> &bull; Effective Date: November 16, 2026 &bull; Last Updated: November 16, 2026</div>
-        <span class="badge-pill">Family Safe &bull; Local-First Gameplay &bull; Zero Personal Tracking</span>
+        <div class="meta-date">Application ID: <code>com.devang.pandadoku</code> &bull; Effective Date: November 16, 2026 &bull; Last Updated: December 19, 2026</div>
+        <span class="badge-pill">Family Safe &bull; No Advertising ID &bull; Local-First Gameplay</span>
       </div>
     </div>
 
     <div class="highlight-box">
-      <p><strong>Executive Summary:</strong> PandaDoku is an offline-friendly, logic-first territory puzzle game engineered by <strong>Devang Bhumbhaliya Babubhai</strong>. <strong>All gameplay progress (500 levels, daily streak, hints, hearts, high scores) is stored exclusively on your device.</strong> We do not operate remote databases, do not require user accounts or personal profiles, and do not collect, harvest, or sell personal information. Third-party advertising provided by Google AdMob is strictly configured in G-rated Family-Safe mode in full compliance with the Google Play Families Policy.</p>
+      <p><strong>Executive Summary:</strong> PandaDoku is an offline-friendly, logic-first territory puzzle game engineered by <strong>Devang Bhumbhaliya Babubhai</strong>. <strong>All gameplay progress (500 levels, daily streak, hints, hearts, high scores) is stored exclusively on your device.</strong> We do not operate remote databases, do not require user accounts or personal profiles, do not collect the Android Advertising ID (<code>AD_ID</code>), and do not collect, harvest, or sell personal information. Third-party advertising provided by Google AdMob is strictly configured in G-rated, non-personalized Family-Safe mode for all players in compliance with the Google Play Families Policy.</p>
     </div>
 
     <h2>1. Introduction &amp; Scope</h2>
@@ -185,8 +185,10 @@
     <h2>3. Advertising &amp; Third-Party Services (Google AdMob)</h2>
     <p>PandaDoku is free to play and supported by transparent, non-intrusive mobile advertising provided by <strong>Google AdMob</strong> (Google LLC). To protect children and families, our AdMob integration strictly enforces the following policies:</p>
     <ul>
-      <li><strong>Family-Safe &amp; Child-Directed Configuration:</strong> The game programmatically initializes AdMob with <code>tagForChildDirectedTreatment = true</code>, <code>tagForUnderAgeOfConsent = true</code>, and <code>maxAdContentRating = General (G)</code>.</li>
-      <li><strong>Non-Personalized Ads:</strong> In accordance with Google Play's Families Policy and COPPA, personalized or interest-based behavioral profiling is disabled. Ads shown are contextual and strictly appropriate for general audiences.</li>
+      <li><strong>Family-Safe &amp; Child-Directed Configuration:</strong> The game programmatically initializes AdMob with <code>tagForChildDirectedTreatment = true</code>, <code>tagForUnderAgeOfConsent = true</code>, and <code>maxAdContentRating = General (G)</code> for all players, and passes <code>tagForUnderAgeOfConsent = true</code> during User Messaging Platform (UMP) consent initialization.</li>
+      <li><strong>No Advertising ID (AAID) Collection:</strong> The Android Advertising ID and AdServices permissions (<code>com.google.android.gms.permission.AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, and <code>ACCESS_ADSERVICES_TOPICS</code>) are explicitly removed from our release builds, so no Advertising ID is requested or transmitted.</li>
+      <li><strong>Non-Personalized Ads:</strong> Every banner, interstitial, and rewarded ad request explicitly sets <code>npa = true</code> (non-personalized ads). In accordance with Google Play's Families Policy and COPPA, personalized or interest-based behavioral profiling is disabled. Ads shown are contextual and appropriate for general audiences.</li>
+      <li><strong>Families Self-Certified Ads SDK:</strong> Google AdMob is a Google Play Families Self-Certified Ads SDK. When online, AdMob may process limited technical/contextual data solely for ad delivery, fraud prevention, and frequency capping (such as IP-based coarse region and basic app/ad diagnostics) in accordance with Google's policies.</li>
       <li><strong>Non-Intrusive Banner Placement:</strong> Top-aligned adaptive banners are placed with safe-area spacing and never cover gameplay controls or tiles.</li>
       <li><strong>Voluntary Rewarded Ads:</strong> Players may choose to watch short video ads voluntarily in exchange for in-game assistance (+1 Hint, +1 Logic Scan, or +1 Heart Revive). These ads are never forced.</li>
       <li><strong>Paced Interstitial Ads:</strong> Short interstitial ads only appear between completed puzzles every 3 levels with strict frequency caps and a cooldown period. They never interrupt active puzzle solving.</li>
@@ -197,16 +199,15 @@
     <p>PandaDoku requests only the bare minimum permissions required for game functionality:</p>
     <ul>
       <li><code>android.permission.INTERNET</code>: Required solely to load family-safe Google AdMob advertisements and voluntary rewarded video ads when connected to the internet.</li>
-      <li><code>android.permission.ACCESS_NETWORK_STATE</code>: Enables the game to detect offline mode and disable ad requests gracefully when no internet connection is present.</li>
-      <li><code>android.permission.VIBRATE</code>: Drives subtle, pleasant haptic feedback when tapping tiles, placing pandas, or completing levels. This can be toggled on or off at any time in the in-game Settings.</li>
-      <li><strong>No Sensitive Permissions:</strong> PandaDoku does NOT request Camera, Microphone, Location, Contacts, SMS, Storage, or Phone State permissions.</li>
+      <li><code>android.permission.ACCESS_NETWORK_STATE</code>: Enables the game to detect offline mode and handle ad requests gracefully when no internet connection is present.</li>
+      <li><strong>No Advertising ID or Sensitive Permissions:</strong> PandaDoku explicitly removes <code>AD_ID</code> and <code>ACCESS_ADSERVICES_*</code> permissions and does NOT request Camera, Microphone, Location, Contacts, SMS, Storage, or Phone State permissions. Optional in-game haptic feedback uses only standard device vibration controls when supported and can be toggled on or off in Settings.</li>
     </ul>
 
     <h2>5. Children's Privacy (COPPA &amp; Google Play Families Policy)</h2>
     <p>PandaDoku is designed for players of all ages, including children and families:</p>
     <ul>
       <li>We strictly comply with the <strong>Children's Online Privacy Protection Act (COPPA)</strong> and the <strong>EU General Data Protection Regulation (GDPR-K)</strong>.</li>
-      <li>We do not knowingly collect personal data from children under the age of 13 (or under 16 in the European Economic Area).</li>
+      <li>We do not knowingly collect personal data or Advertising IDs from children under the age of 13 (or under 16 in the European Economic Area), and all players receive the same child-safe, non-personalized experience.</li>
       <li>Advertisements served are certified family-safe and rated General (G) through Google AdMob's Families-compliant ad network.</li>
       <li>Parents or guardians with questions regarding their child's privacy may contact us at any time.</li>
     </ul>
@@ -214,8 +215,7 @@
     <h2>6. User Control &amp; Data Deletion Rights</h2>
     <p>Because your gameplay data is stored strictly on your local device:</p>
     <ul>
-      <li><strong>In-App Reset:</strong> You can reset all levels, unlocked content, and streak records at any time from within the game's Settings menu.</li>
-      <li><strong>Complete Erasure:</strong> Clearing the app's cache/data via your Android device settings (<em>Settings &gt; Apps &gt; PandaDoku &gt; Clear Storage</em>) or uninstalling the application instantly and permanently erases all saved gameplay data from your device.</li>
+      <li><strong>Complete Erasure:</strong> Because no account or cloud database exists, clearing the app's cache/data via your Android device settings (<em>Settings &gt; Apps &gt; PandaDoku &gt; Storage &gt; Clear Storage</em>) or uninstalling the application instantly and permanently erases all saved gameplay data from your device.</li>
     </ul>
 
     <h2>7. Security Safeguards</h2>
